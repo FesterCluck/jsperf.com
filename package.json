@@ -55,7 +55,7 @@
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
     "qs": "^6.17.1",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "umzug": "^3.8.3"
   },
   "devDependencies": {
